@@ -40,9 +40,9 @@ if(APPLE)
 endif()
 juce_add_plugin(RemoteSessionLink
     PRODUCT_NAME "RemoteSession Link"
-    COMPANY_NAME "Anti-Music"
+    COMPANY_NAME "Big Dumb Robot"
     BUNDLE_ID com.antimusic.remotesession.link
-    PLUGIN_MANUFACTURER_CODE Antm
+    PLUGIN_MANUFACTURER_CODE Bdrb
     PLUGIN_CODE RsLk
     FORMATS ${LINK_FORMATS}
     IS_SYNTH FALSE

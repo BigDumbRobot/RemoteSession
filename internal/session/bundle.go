@@ -12,10 +12,10 @@ import (
 	"strings"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/timeline"
-	"antimusic.dev/remotesession/internal/wav"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/wav"
 )
 
 // Bundle makes dir a sendable take of kind (take.KindStems or

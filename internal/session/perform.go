@@ -10,8 +10,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"antimusic.dev/remotesession/internal/live"
-	"antimusic.dev/remotesession/internal/xfer"
+	"bigdumbrobot.dev/remotesession/internal/live"
+	"bigdumbrobot.dev/remotesession/internal/xfer"
 )
 
 // The musician's live audio, so the engineer hears the performance as it

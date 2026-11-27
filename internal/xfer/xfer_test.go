@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // fakeTake writes a take the way the recorder does: a manifest, a master

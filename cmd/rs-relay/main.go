@@ -13,7 +13,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"antimusic.dev/remotesession/internal/pair"
+	"bigdumbrobot.dev/remotesession/internal/pair"
 )
 
 func main() {

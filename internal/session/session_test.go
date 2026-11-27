@@ -14,11 +14,11 @@ import (
 	"testing"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/live"
-	"antimusic.dev/remotesession/internal/pair"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/xfer"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/live"
+	"bigdumbrobot.dev/remotesession/internal/pair"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/xfer"
 )
 
 // writeWAV writes a 16-bit stereo PCM WAV with no timestamp.

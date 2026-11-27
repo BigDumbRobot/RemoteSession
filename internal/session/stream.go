@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"time"
 
-	"antimusic.dev/remotesession/internal/live"
+	"bigdumbrobot.dev/remotesession/internal/live"
 )
 
 // Stream wire format: one JSON header line, then frames of

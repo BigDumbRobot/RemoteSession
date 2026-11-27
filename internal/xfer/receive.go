@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // OriginFile in a received take records which sender take it holds.

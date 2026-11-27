@@ -1,4 +1,6 @@
-# AntiMusic RemoteSession
+# RemoteSession
+
+By Big Dumb Robot.
 
 Remote recording for DAW sessions. This repository currently holds the
 recording foundation:

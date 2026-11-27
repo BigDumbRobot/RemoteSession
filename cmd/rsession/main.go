@@ -24,18 +24,18 @@ import (
 	"syscall"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/latency"
-	"antimusic.dev/remotesession/internal/link"
-	"antimusic.dev/remotesession/internal/live"
-	"antimusic.dev/remotesession/internal/pair"
-	"antimusic.dev/remotesession/internal/ptsl"
-	"antimusic.dev/remotesession/internal/recorder"
-	"antimusic.dev/remotesession/internal/session"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/timeline"
-	"antimusic.dev/remotesession/internal/transport"
-	"antimusic.dev/remotesession/internal/xfer"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/latency"
+	"bigdumbrobot.dev/remotesession/internal/link"
+	"bigdumbrobot.dev/remotesession/internal/live"
+	"bigdumbrobot.dev/remotesession/internal/pair"
+	"bigdumbrobot.dev/remotesession/internal/ptsl"
+	"bigdumbrobot.dev/remotesession/internal/recorder"
+	"bigdumbrobot.dev/remotesession/internal/session"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/transport"
+	"bigdumbrobot.dev/remotesession/internal/xfer"
 )
 
 const usage = `usage: rsession <command> [flags]
@@ -310,7 +310,7 @@ func connectPTSL(ctx context.Context, addr string) (*ptsl.Client, ptsl.SessionIn
 	}
 	cctx, cancel := context.WithTimeout(ctx, 5*time.Second)
 	defer cancel()
-	if err := c.Register(cctx, "AntiMusic", "RemoteSession"); err != nil {
+	if err := c.Register(cctx, "Big Dumb Robot", "RemoteSession"); err != nil {
 		c.Close()
 		if strings.Contains(err.Error(), "connection refused") || strings.Contains(err.Error(), "Unavailable") {
 			return nil, ptsl.SessionInfo{}, errors.New("Pro Tools isn't open, so the take was saved but not imported")

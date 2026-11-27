@@ -27,7 +27,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // Version is the protocol version; both sides must match.

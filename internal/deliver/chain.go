@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"antimusic.dev/remotesession/internal/pcm"
-	"antimusic.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/pcm"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
 )
 
 // Plugin is one slot of a post-processing chain: an AU or VST3 given by

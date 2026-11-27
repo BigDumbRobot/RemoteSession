@@ -61,18 +61,14 @@ app: native bin/rs-live
 	cp native/build/rs-render_artefacts/Release/rs-render $(APP)/Contents/Resources/bin/
 	cp bin/rs-live $(APP)/Contents/Resources/bin/
 	cp app/RemoteSession/Info.plist $(APP)/Contents/
-	mkdir -p build/app-tmp/AppIcon.iconset
-	for s in 16 32 128 256 512; do \
-		sips -z $$s $$s assets/icons/app-icon.png --out build/app-tmp/AppIcon.iconset/icon_$${s}x$${s}.png >/dev/null; \
-		sips -z $$((s*2)) $$((s*2)) assets/icons/app-icon.png --out build/app-tmp/AppIcon.iconset/icon_$${s}x$${s}@2x.png >/dev/null; \
-	done
-	iconutil -c icns -o $(APP)/Contents/Resources/AppIcon.icns build/app-tmp/AppIcon.iconset
+	cp assets/icons/robot.icns $(APP)/Contents/Resources/AppIcon.icns
 	codesign --force --deep --sign - $(APP)
 	rm -rf build/app-tmp
 	@echo "built $(APP)"
 
-# Regenerate assets/icons from the logo (tools/icons/make_icons.swift).
+# Refresh the checked-in icons from the Big Dumb Robot logo master.
+BRAND_DIR ?= ../building-blocks/ui/brand/big-dumb-robot
 icons:
 	@mkdir -p build
 	swiftc -O -o build/make_icons tools/icons/make_icons.swift
-	build/make_icons .
+	build/make_icons . "$(BRAND_DIR)"

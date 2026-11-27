@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"antimusic.dev/remotesession/internal/xfer"
+	"bigdumbrobot.dev/remotesession/internal/xfer"
 )
 
 // Every connection is dialled by the client. Its first byte says what it

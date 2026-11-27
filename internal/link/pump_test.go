@@ -10,12 +10,12 @@ import (
 	"testing"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/pcm"
-	"antimusic.dev/remotesession/internal/recorder"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/testsignal"
-	"antimusic.dev/remotesession/internal/wav"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/pcm"
+	"bigdumbrobot.dev/remotesession/internal/recorder"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/testsignal"
+	"bigdumbrobot.dev/remotesession/internal/wav"
 )
 
 // fakeWriter writes a link file exactly as the plugin does

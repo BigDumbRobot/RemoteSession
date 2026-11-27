@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/xfer"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/xfer"
 )
 
 func TestParseCode(t *testing.T) {

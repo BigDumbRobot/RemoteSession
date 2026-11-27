@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"antimusic.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
 )
 
 // SessionInfo is the session metadata needed to place recordings.

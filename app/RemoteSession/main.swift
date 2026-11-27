@@ -1102,6 +1102,18 @@ struct RemoteSessionApp: App {
     @StateObject private var studio = Studio()
     @StateObject private var client = Client()
 
+    init() {
+        guard let legacy = UserDefaults.standard.persistentDomain(forName: "dev.antimusic.remotesession"),
+              let bundleID = Bundle.main.bundleIdentifier else { return }
+
+        let defaults = UserDefaults.standard
+        let current = defaults.persistentDomain(forName: bundleID) ?? [:]
+        let keys = ["listenDevice", "performOut", "lastCode", "latencyDevice", "latencyOut", "latencyIn", "tab"]
+        for key in keys where current[key] == nil {
+            if let value = legacy[key] { defaults.set(value, forKey: key) }
+        }
+    }
+
     var body: some Scene {
         WindowGroup("RemoteSession") {
             RootView(studio: studio, client: client)

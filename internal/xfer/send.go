@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // Sender ships one take directory to a receiver.

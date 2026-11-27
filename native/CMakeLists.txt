@@ -12,7 +12,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Same JUCE as Anti-Music's Panner. JUCE 8 bundles the AAX SDK. Set
+# Same JUCE as Big Dumb Robot’s Panner. JUCE 8 bundles the AAX SDK. Set
 # FETCHCONTENT_SOURCE_DIR_JUCE to an existing checkout to build offline.
 include(FetchContent)
 FetchContent_Declare(JUCE
@@ -44,9 +44,10 @@ if(APPLE)
 endif()
 juce_add_plugin(RemoteSessionLink
     PRODUCT_NAME "RemoteSession Link"
-    COMPANY_NAME "Anti-Music"
-    BUNDLE_ID com.antimusic.remotesession.link
-    PLUGIN_MANUFACTURER_CODE Antm
+    COMPANY_NAME "Big Dumb Robot"
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/assets/plugin-icon.png"
+    BUNDLE_ID com.bigdumbrobot.remotesession.link
+    PLUGIN_MANUFACTURER_CODE Bdrb
     PLUGIN_CODE RsLk
     FORMATS ${LINK_FORMATS}
     IS_SYNTH FALSE

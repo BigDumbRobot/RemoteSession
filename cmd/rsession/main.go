@@ -16,13 +16,13 @@ import (
 	"syscall"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/link"
-	"antimusic.dev/remotesession/internal/ptsl"
-	"antimusic.dev/remotesession/internal/recorder"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/timeline"
-	"antimusic.dev/remotesession/internal/transport"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/link"
+	"bigdumbrobot.dev/remotesession/internal/ptsl"
+	"bigdumbrobot.dev/remotesession/internal/recorder"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/transport"
 )
 
 const usage = `usage: rsession <command> [flags]
@@ -209,7 +209,7 @@ func connectPTSL(ctx context.Context, addr string) (*ptsl.Client, ptsl.SessionIn
 	}
 	cctx, cancel := context.WithTimeout(ctx, 5*time.Second)
 	defer cancel()
-	if err := c.Register(cctx, "AntiMusic", "RemoteSession"); err != nil {
+	if err := c.Register(cctx, "Big Dumb Robot", "RemoteSession"); err != nil {
 		c.Close()
 		return nil, ptsl.SessionInfo{}, fmt.Errorf("connecting to Pro Tools at %s: %w", addr, err)
 	}

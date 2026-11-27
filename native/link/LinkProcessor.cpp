@@ -29,6 +29,7 @@ juce::File LinkProcessor::linksDirectory()
 {
     if (auto* dir = std::getenv ("RS_LINK_DIR"))
         return juce::File (juce::String::fromUTF8 (dir));
+    // Share the directory used by existing RemoteSession installations.
     return juce::File::getSpecialLocation (juce::File::userApplicationDataDirectory)
         .getChildFile ("AntiMusic/RemoteSession/links");
 }

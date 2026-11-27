@@ -49,6 +49,7 @@ func Dir() string {
 	if d := os.Getenv("RS_LINK_DIR"); d != "" {
 		return d
 	}
+	// Share the directory used by existing Link plug-in installations.
 	home, _ := os.UserHomeDir()
 	return filepath.Join(home, "Library", "Application Support", "AntiMusic", "RemoteSession", "links")
 }

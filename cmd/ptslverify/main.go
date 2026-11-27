@@ -21,11 +21,11 @@ import (
 	"strings"
 	"time"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/ptsl"
-	"antimusic.dev/remotesession/internal/recorder"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/testsignal"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/ptsl"
+	"bigdumbrobot.dev/remotesession/internal/recorder"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/testsignal"
 )
 
 const rate = 48000
@@ -54,7 +54,7 @@ func run(dir string) error {
 		return err
 	}
 	defer c.Close()
-	if err := c.Register(ctx, "AntiMusic", "RemoteSession verify"); err != nil {
+	if err := c.Register(ctx, "Big Dumb Robot", "RemoteSession verify"); err != nil {
 		return err
 	}
 	name := "rs_verify_" + time.Now().Format("150405")

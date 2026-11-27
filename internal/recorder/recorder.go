@@ -29,8 +29,8 @@ import (
 	"syscall"
 	"time"
 
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
 )
 
 // Config describes one take. Set exactly one of Device or Input.

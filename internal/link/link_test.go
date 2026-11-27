@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"antimusic.dev/remotesession/internal/testsignal"
+	"bigdumbrobot.dev/remotesession/internal/testsignal"
 )
 
 const native = "../../native/build"

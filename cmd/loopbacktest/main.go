@@ -19,11 +19,11 @@ import (
 	"strings"
 	"time"
 
-	"antimusic.dev/remotesession/internal/pcm"
-	"antimusic.dev/remotesession/internal/recorder"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/testsignal"
-	"antimusic.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/pcm"
+	"bigdumbrobot.dev/remotesession/internal/recorder"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/testsignal"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
 )
 
 func main() {

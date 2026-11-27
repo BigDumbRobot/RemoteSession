@@ -11,8 +11,8 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/encoding/protowire"
 
-	"antimusic.dev/remotesession/internal/ptsl"
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/ptsl"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // fakePT serves PTSL's single RPC with scripted transport state.

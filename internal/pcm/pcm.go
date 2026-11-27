@@ -10,8 +10,8 @@ import (
 	"math"
 	"os"
 
-	"antimusic.dev/remotesession/internal/caf"
-	"antimusic.dev/remotesession/internal/wav"
+	"bigdumbrobot.dev/remotesession/internal/caf"
+	"bigdumbrobot.dev/remotesession/internal/wav"
 )
 
 // File is an open PCM file.

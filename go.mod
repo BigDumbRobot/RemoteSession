@@ -1,4 +1,4 @@
-module antimusic.dev/remotesession
+module bigdumbrobot.dev/remotesession
 
 go 1.25.0
 

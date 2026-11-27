@@ -19,11 +19,11 @@ import (
 	"strconv"
 	"time"
 
-	"antimusic.dev/remotesession/internal/caf"
-	"antimusic.dev/remotesession/internal/pcm"
-	"antimusic.dev/remotesession/internal/take"
-	"antimusic.dev/remotesession/internal/timeline"
-	"antimusic.dev/remotesession/internal/wav"
+	"bigdumbrobot.dev/remotesession/internal/caf"
+	"bigdumbrobot.dev/remotesession/internal/pcm"
+	"bigdumbrobot.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/timeline"
+	"bigdumbrobot.dev/remotesession/internal/wav"
 )
 
 const ReportFile = "delivery.json"
@@ -222,7 +222,7 @@ func Render(ctx context.Context, dir string, opts Options) (*Report, error) {
 		opts.FFmpeg = "ffmpeg"
 	}
 	if opts.Originator == "" {
-		opts.Originator = "AntiMusic RemoteSession"
+		opts.Originator = "Big Dumb Robot RemoteSession"
 	}
 	plan, m, err := MakePlan(dir, opts.MinFrames)
 	if err != nil {

@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"antimusic.dev/remotesession/internal/deliver"
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/deliver"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 func renderer(t *testing.T) string {

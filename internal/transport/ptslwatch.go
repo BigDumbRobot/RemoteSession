@@ -8,8 +8,8 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"antimusic.dev/remotesession/internal/ptsl"
-	"antimusic.dev/remotesession/internal/take"
+	"bigdumbrobot.dev/remotesession/internal/ptsl"
+	"bigdumbrobot.dev/remotesession/internal/take"
 )
 
 // HostMicros reads the capture clock: mach_absolute_time in µs, the clock
